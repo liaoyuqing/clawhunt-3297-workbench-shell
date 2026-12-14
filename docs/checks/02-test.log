@@ -1,0 +1,53 @@
+# 订单 #3297 会员空间工作台外壳 · 复核记录
+# 命令（仓库根目录执行）：npx vitest run --reporter=verbose
+# 记录时间：2026-12-14 02:29:19Z
+
+
+ RUN  v2.1.9 .
+
+ ✓ src/workbench/badge/useBadgePolling.test.ts > AC5 页面隐藏时角标轮询暂停 > 每 60 秒批量请求一次，一次请求包含全部角标 key
+ ✓ src/workbench/menu/buildMenu.test.ts > AC1 权限过滤：只有权限 a 的用户只看到要求 a 或无权限要求的菜单项 > 只保留权限码全部满足的项与无权限要求的项
+ ✓ src/workbench/menu/buildMenu.test.ts > AC1 权限过滤：只有权限 a 的用户只看到要求 a 或无权限要求的菜单项 > 权限并集判定：缺少任一权限码即隐藏
+ ✓ src/workbench/menu/buildMenu.test.ts > AC1 权限过滤：只有权限 a 的用户只看到要求 a 或无权限要求的菜单项 > 真实菜单配置：只读角色看不到会员标签、商机看板与系统设置
+ ✓ src/workbench/menu/buildMenu.test.ts > AC2 子项全部被隐藏的分组不渲染 > 整组无可见子项时分组消失
+ ✓ src/workbench/menu/buildMenu.test.ts > AC2 子项全部被隐藏的分组不渲染 > 只有隐藏路由的分组同样不渲染
+ ✓ src/workbench/menu/buildMenu.test.ts > 菜单生成的其他约定 > 按 menuGroups.order 排序分组，按菜单项 order 排序子项
+ ✓ src/workbench/menu/buildMenu.test.ts > 菜单生成的其他约定 > 模块开关关闭时对应菜单项被隐藏
+ ✓ src/workbench/menu/buildMenu.test.ts > 菜单生成的其他约定 > 外链菜单项保留 external 标记，角标 key 去重收集
+ ✓ src/workbench/badge/useBadgePolling.test.ts > AC5 页面隐藏时角标轮询暂停 > 页面隐藏时暂停轮询，恢复可见时立即补一次并继续
+ ✓ src/workbench/badge/useBadgePolling.test.ts > AC5 页面隐藏时角标轮询暂停 > 挂载时页面已隐藏则不请求，切回可见才发起
+ ✓ src/workbench/badge/useBadgePolling.test.ts > AC5 页面隐藏时角标轮询暂停 > 没有角标 key 时不发请求
+ ✓ src/workbench/badge/useBadgePolling.test.ts > AC5 页面隐藏时角标轮询暂停 > 请求失败记录错误，下一次轮询继续重试
+ ✓ src/workbench/badge/useBadgePolling.test.ts > AC5 页面隐藏时角标轮询暂停 > 卸载后不再轮询
+ ✓ src/workbench/menu/active.test.ts > AC3 激活态：最长前缀匹配 > 访问 /members/123/edit 高亮 /members 菜单项
+ ✓ src/workbench/menu/active.test.ts > AC3 激活态：最长前缀匹配 > 更长的前缀优先：/members/tags/12 命中会员标签而不是会员列表
+ ✓ src/workbench/menu/active.test.ts > AC3 激活态：最长前缀匹配 > 前缀必须落在路径分段边界：/members-archive 不高亮会员
+ ✓ src/workbench/menu/active.test.ts > AC3 激活态：最长前缀匹配 > 忽略查询串、hash 与末尾斜杠
+ ✓ src/workbench/menu/active.test.ts > AC3 激活态：最长前缀匹配 > 路径归一化与外链排除
+ ✓ src/workbench/menu/active.test.ts > 路由匹配与面包屑 > /members/123/edit 命中隐藏的会员编辑路由
+ ✓ src/workbench/menu/active.test.ts > 路由匹配与面包屑 > 面包屑为 分组 / 父菜单项 / 当前路由
+ ✓ src/workbench/components/SideMenu.test.tsx > 菜单组件 > 渲染分组与展开子项，激活项带 aria-current
+ ✓ src/workbench/components/SideMenu.test.tsx > 菜单组件 > 折叠的分组不渲染子项，点击分组切换回调携带分组 key
+ ✓ src/workbench/components/SideMenu.test.tsx > 菜单组件 > 角标数字来自 badgeCounts，命中菜单链接
+ ✓ src/workbench/components/SideMenu.test.tsx > 菜单组件 > 外链菜单项新窗口打开并带 noopener
+ ✓ src/workbench/components/SideMenu.test.tsx > 菜单组件 > 点击站内菜单项交给 onSelect 处理，不触发整页跳转
+ ✓ src/workbench/components/SideMenu.test.tsx > 菜单组件 > 没有可见分组时给出空态文案
+ ✓ src/workbench/appShell.test.tsx > AC3 访问 /members/123/edit 时高亮 /members 菜单项 > 激活父级菜单并给出三级面包屑 305ms
+ ✓ src/workbench/featureFlags.test.tsx > AC4 模块开关关闭的模块菜单不显示，直接访问其路由进入 /404 > 活动模块关闭：菜单无活动分组，直接访问 /activities 进入 404 333ms
+ ✓ src/workbench/appShell.test.tsx > AC1 权限过滤在界面上的表现 > 只读角色看不到无权菜单项与整组被过滤的分组
+ ✓ src/workbench/featureFlags.test.tsx > AC4 模块开关关闭的模块菜单不显示，直接访问其路由进入 /404 > 活动模块启用：菜单出现活动分组，/activities 正常渲染
+ ✓ src/workbench/featureFlags.test.tsx > AC4 模块开关关闭的模块菜单不显示，直接访问其路由进入 /404 > 数据模块关闭时 /reports 进入 404，其他模块页面不受影响
+ ✓ src/workbench/featureFlags.test.tsx > AC4 模块开关关闭的模块菜单不显示，直接访问其路由进入 /404 > 模块开关接口失败时给出告警，业务路由不渲染
+ ✓ src/workbench/featureFlags.test.tsx > 权限不足的既有路由进入 403 > 只读角色访问 /settings/users 进入 403
+ ✓ src/workbench/appShell.test.tsx > AC1 权限过滤在界面上的表现 > 同一组织下切换角色后菜单即时收缩
+ ✓ src/workbench/appShell.test.tsx > AC2 空分组与角标 > 把组织从全开切到关闭活动模块的组织后，活动分组整体消失且其他分组仍在
+ ✓ src/workbench/appShell.test.tsx > AC2 空分组与角标 > 菜单角标展示轮询结果，且一次请求批量带上全部角标 key
+ ✓ src/workbench/appShell.test.tsx > 展开状态持久化与未知路由 > 点击分组写入 localStorage，再次点击移除
+ ✓ src/workbench/appShell.test.tsx > 展开状态持久化与未知路由 > 未知路由渲染 404 页面
+
+ Test Files  6 passed (6)
+      Tests  39 passed (39)
+   Start at  10:28:56
+   Duration  21.69s (transform 5.89s, setup 2.93s, collect 45.92s, tests 1.94s, environment 9.50s, prepare 1.10s)
+
+EXIT=0

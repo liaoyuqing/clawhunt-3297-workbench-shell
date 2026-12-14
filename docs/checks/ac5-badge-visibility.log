@@ -1,0 +1,20 @@
+# 订单 #3297 会员空间工作台外壳 · 复核记录
+# 命令（仓库根目录执行）：npx vitest run -t "AC5" --reporter=verbose
+# 记录时间：2026-12-14 02:12:54Z
+
+
+ RUN  v2.1.9 .
+
+ ✓ src/workbench/badge/useBadgePolling.test.ts > AC5 页面隐藏时角标轮询暂停 > 每 60 秒批量请求一次，一次请求包含全部角标 key
+ ✓ src/workbench/badge/useBadgePolling.test.ts > AC5 页面隐藏时角标轮询暂停 > 页面隐藏时暂停轮询，恢复可见时立即补一次并继续
+ ✓ src/workbench/badge/useBadgePolling.test.ts > AC5 页面隐藏时角标轮询暂停 > 挂载时页面已隐藏则不请求，切回可见才发起
+ ✓ src/workbench/badge/useBadgePolling.test.ts > AC5 页面隐藏时角标轮询暂停 > 没有角标 key 时不发请求
+ ✓ src/workbench/badge/useBadgePolling.test.ts > AC5 页面隐藏时角标轮询暂停 > 请求失败记录错误，下一次轮询继续重试
+ ✓ src/workbench/badge/useBadgePolling.test.ts > AC5 页面隐藏时角标轮询暂停 > 卸载后不再轮询
+
+ Test Files  1 passed | 5 skipped (6)
+      Tests  6 passed | 33 skipped (39)
+   Start at  10:12:19
+   Duration  33.48s (transform 9.74s, setup 5.17s, collect 76.57s, tests 111ms, environment 15.87s, prepare 1.60s)
+
+EXIT=0

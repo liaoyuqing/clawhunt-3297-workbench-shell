@@ -1,0 +1,17 @@
+# 订单 #3297 会员空间工作台外壳 · 复核记录
+# 前置：npm run build
+# 命令（仓库根目录执行）：node node_modules/vite/bin/vite.js preview --port 4199 --strictPort
+# 说明：预览服务器挂载与开发服务器相同的 mock 接口；下列请求验证响应结构与 SPA 回退
+# 记录时间：2026-12-14 02:14:31Z
+
+GET /api/workbench/feature-flags?org_id=org-demo-001
+{"orgId":"org-demo-001","modules":["home","members","resources","knowledge","data","system"],"updatedAt":"2026-01-05T08:00:00.000Z"}
+
+GET /api/workbench/feature-flags?org_id=org-demo-002
+{"orgId":"org-demo-002","modules":["home","members","resources","knowledge","activity","data","system"],"updatedAt":"2026-01-05T08:00:00.000Z"}
+
+GET /api/workbench/badges?org_id=org-demo-001&keys=members.pending,knowledge.review,activities.today
+{"orgId":"org-demo-001","counts":{"members.pending":12,"knowledge.review":8,"activities.today":3},"fetchedAt":"2026-01-05T08:00:00.000Z"}
+
+GET / -> HTTP 200
+GET /members/123/edit -> HTTP 200

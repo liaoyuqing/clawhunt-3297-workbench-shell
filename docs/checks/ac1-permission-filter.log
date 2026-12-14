@@ -1,0 +1,19 @@
+# 订单 #3297 会员空间工作台外壳 · 复核记录
+# 命令（仓库根目录执行）：npx vitest run -t "AC1" --reporter=verbose
+# 记录时间：2026-12-14 02:07:56Z
+
+
+ RUN  v2.1.9 .
+
+ ✓ src/workbench/menu/buildMenu.test.ts > AC1 权限过滤：只有权限 a 的用户只看到要求 a 或无权限要求的菜单项 > 只保留权限码全部满足的项与无权限要求的项
+ ✓ src/workbench/menu/buildMenu.test.ts > AC1 权限过滤：只有权限 a 的用户只看到要求 a 或无权限要求的菜单项 > 权限并集判定：缺少任一权限码即隐藏
+ ✓ src/workbench/menu/buildMenu.test.ts > AC1 权限过滤：只有权限 a 的用户只看到要求 a 或无权限要求的菜单项 > 真实菜单配置：只读角色看不到会员标签、商机看板与系统设置
+ ✓ src/workbench/appShell.test.tsx > AC1 权限过滤在界面上的表现 > 只读角色看不到无权菜单项与整组被过滤的分组 752ms
+ ✓ src/workbench/appShell.test.tsx > AC1 权限过滤在界面上的表现 > 同一组织下切换角色后菜单即时收缩
+
+ Test Files  2 passed | 4 skipped (6)
+      Tests  5 passed | 34 skipped (39)
+   Start at  10:06:53
+   Duration  61.99s (transform 18.81s, setup 4.65s, collect 144.44s, tests 1.04s, environment 23.36s, prepare 2.02s)
+
+EXIT=0

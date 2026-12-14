@@ -1,0 +1,18 @@
+# 订单 #3297 会员空间工作台外壳 · 复核记录
+# 命令（仓库根目录执行）：npx vitest run -t "AC2" --reporter=verbose
+# 记录时间：2026-12-14 02:29:47Z
+
+
+ RUN  v2.1.9 .
+
+ ✓ src/workbench/menu/buildMenu.test.ts > AC2 子项全部被隐藏的分组不渲染 > 整组无可见子项时分组消失
+ ✓ src/workbench/menu/buildMenu.test.ts > AC2 子项全部被隐藏的分组不渲染 > 只有隐藏路由的分组同样不渲染
+ ✓ src/workbench/appShell.test.tsx > AC2 空分组与角标 > 把组织从全开切到关闭活动模块的组织后，活动分组整体消失且其他分组仍在 320ms
+ ✓ src/workbench/appShell.test.tsx > AC2 空分组与角标 > 菜单角标展示轮询结果，且一次请求批量带上全部角标 key
+
+ Test Files  2 passed | 4 skipped (6)
+      Tests  4 passed | 35 skipped (39)
+   Start at  10:29:25
+   Duration  20.31s (transform 5.60s, setup 2.89s, collect 44.20s, tests 392ms, environment 9.58s, prepare 1.02s)
+
+EXIT=0

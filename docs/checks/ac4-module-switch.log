@@ -1,0 +1,18 @@
+# 订单 #3297 会员空间工作台外壳 · 复核记录
+# 命令（仓库根目录执行）：npx vitest run -t "AC4" --reporter=verbose
+# 记录时间：2026-12-14 02:12:12Z
+
+
+ RUN  v2.1.9 .
+
+ ✓ src/workbench/featureFlags.test.tsx > AC4 模块开关关闭的模块菜单不显示，直接访问其路由进入 /404 > 活动模块关闭：菜单无活动分组，直接访问 /activities 进入 404 512ms
+ ✓ src/workbench/featureFlags.test.tsx > AC4 模块开关关闭的模块菜单不显示，直接访问其路由进入 /404 > 活动模块启用：菜单出现活动分组，/activities 正常渲染
+ ✓ src/workbench/featureFlags.test.tsx > AC4 模块开关关闭的模块菜单不显示，直接访问其路由进入 /404 > 数据模块关闭时 /reports 进入 404，其他模块页面不受影响
+ ✓ src/workbench/featureFlags.test.tsx > AC4 模块开关关闭的模块菜单不显示，直接访问其路由进入 /404 > 模块开关接口失败时给出告警，业务路由不渲染
+
+ Test Files  1 passed | 5 skipped (6)
+      Tests  4 passed | 35 skipped (39)
+   Start at  10:11:33
+   Duration  37.67s (transform 11.24s, setup 3.95s, collect 86.47s, tests 880ms, environment 12.28s, prepare 1.56s)
+
+EXIT=0

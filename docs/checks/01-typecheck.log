@@ -1,0 +1,9 @@
+# 订单 #3297 会员空间工作台外壳 · 复核记录
+# 命令（仓库根目录执行）：npm run typecheck
+# 记录时间：2026-12-14 02:28:50Z
+
+
+> clawhunt-3297-workbench-shell@1.0.0 typecheck
+> tsc --noEmit -p tsconfig.json
+
+EXIT=0
